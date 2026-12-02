@@ -3,3 +3,8 @@ obj/
 .vs/
 *.user
 *.suo
+
+# macOS build products
+macOS/build/
+macOS/dist/
+.DS_Store

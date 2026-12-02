@@ -56,3 +56,8 @@ dotnet publish Anotador.csproj -c Release -r win-x64 --self-contained false -p:D
 ```
 
 O aplicativo usa C#, WPF e APIs do Windows.
+
+
+## Prévia para macOS (Intel e Apple Silicon)
+
+A implementação nativa universal para macOS 14 ou superior está em [`macOS/`](macOS/README.md). Consulte o guia para compilar, instalar e conhecer os recursos e limitações da prévia. Esta edição ainda precisa de validação real e não substitui as releases estáveis para Windows.
