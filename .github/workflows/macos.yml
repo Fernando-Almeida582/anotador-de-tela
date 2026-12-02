@@ -15,7 +15,7 @@ jobs:
       - name: Build Intel and Apple Silicon
         run: bash macOS/build.sh
       - name: Self-test
-        run: '"macOS/dist/Anotador de Tela.app/Contents/MacOS/Anotador" --self-test
+        run: '"macOS/dist/Anotador de Tela.app/Contents/MacOS/Anotador" --self-test'
       - uses: actions/upload-artifact@v4
         with:
           name: Anotador-macOS-universal
